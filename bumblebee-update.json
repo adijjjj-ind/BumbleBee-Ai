@@ -3,6 +3,6 @@
   "versionName": "3.3",
   "date": "11/12/2026",
   "changelog": "- Groq Whisper voice (accuracy fix)\n- Inline mic (no full-screen)\n- Float toggle on/off\n- Charging connect/disconnect custom voice\n- 3 themes + voice picker\n- Real decimal charging %\n- Last-update time",
-  "apkUrl": "https://github.com/adijjjj-ind/bumblebee-updates/releases/download/v3.3/app.apk",
+  "apkUrl": "https://github.com/adijjjj-ind/BumbleBee-Ai/releases/download/v3.3/app.apk",
   "sha256": "6d5903c944090ae623b17facc45008cc3e647620daabe340f4d614518477cf04"
 }
